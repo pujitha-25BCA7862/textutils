@@ -1,70 +1,90 @@
-# Getting Started with Create React App
+# TextUtils – Text Manipulation Tool
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+TextUtils is a simple and user-friendly React web application that helps users perform various text manipulation operations quickly and easily.
 
-## Available Scripts
+It allows users to modify text, analyze text content, and perform common text operations with just a single click.
 
-In the project directory, you can run:
+## 🌐 Live Demo
 
-### `npm start`
+[Click here to use TextUtils](https://pujitha-25BCA7862.github.io/textutils/)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ✨ Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Convert to Uppercase:** Convert all text into uppercase letters.
+- **Convert to Lowercase:** Convert all text into lowercase letters.
+- **Capitalize Text:** Capitalize the text.
+- **Remove Extra Spaces:** Remove unnecessary spaces from the text.
+- **Copy Text:** Copy the modified text to the clipboard.
+- **Clear Text:** Clear the text area instantly.
+- **Word Counter:** Count the total number of words.
+- **Character Counter:** Count the total number of characters.
+- **Reading Time:** Estimate the time required to read the entered text.
+- **Dark Mode:** Switch between light and dark themes for a better user experience.
 
-### `npm test`
+## 🛠️ Technologies Used
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- Visual Studio Code
 
-### `npm run build`
+## 📸 Project Overview
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+TextUtils provides an interactive interface where users can enter text and apply different operations instantly. It also displays useful text statistics such as word count, character count, and estimated reading time.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Installation and Setup
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Follow these steps to run the project locally.
 
-### `npm run eject`
+1. Clone the repository:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+   ```bash
+   git clone https://github.com/pujitha-25BCA7862/textutils.git
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. Navigate to the project directory:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+   ```bash
+   cd textutils
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+3. Install dependencies:
 
-## Learn More
+   ```bash
+   npm install
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. Start the development server:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+   ```bash
+   npm start
+   ```
 
-### Code Splitting
+5. Open your browser and visit:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+   `http://localhost:3000`
 
-### Analyzing the Bundle Size
+## 🎯 Purpose of the Project
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+This project was developed to practice React.js concepts and improve my understanding of frontend development.
 
-### Making a Progressive Web App
+Through this project, I gained practical experience in:
+- React components and JSX
+- State management using React Hooks
+- Event handling
+- Conditional rendering
+- Working with JavaScript string methods
+- Creating responsive user interfaces
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 👩‍💻 Author
 
-### Advanced Configuration
+**J. Lakshmi Pujitha**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- GitHub: [pujitha-25BCA7862](https://github.com/pujitha-25BCA7862)
+- LinkedIn: [J. Lakshmi Pujitha](https://linkedin.com/in/jandhyam-lakshmi-pujitha)
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+⭐ If you find this project useful, feel free to explore it!
