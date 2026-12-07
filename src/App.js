@@ -17,7 +17,7 @@ function App() {
     }, 3000);
   };
   const [textColor, setTextColor] = useState({
-    color: "white",
+    color: "black",
     backgroundColor: "white",
   });
   const toggleTextChange = () => {
@@ -34,33 +34,37 @@ function App() {
     }
   };
 
-  const removeBodyClass=()=>{
-    document.body.classList.remove('bg-light');
-    document.body.classList.remove('bg-dark');
-    document.body.classList.remove('bg-danger');
-    document.body.classList.remove('bg-primary');
-    document.body.classList.remove('bg-success');
-    document.body.classList.remove('bg-warning');
-  }
+  const removeBodyClass = () => {
+    document.body.classList.remove("bg-light");
+    document.body.classList.remove("bg-dark");
+    document.body.classList.remove("bg-danger");
+    document.body.classList.remove("bg-primary");
+    document.body.classList.remove("bg-success");
+    document.body.classList.remove("bg-warning");
+  };
   const [mode, setMode] = useState("light");
   const [colorChange, setColorChange] = useState("black");
   const [switchModeText, setSwitchModeText] = useState("Dark Mode");
   const toggleSwitchMode = (cls) => {
     removeBodyClass();
     console.log(cls);
-    document.body.classList.add('bg-' + cls);
+    document.body.classList.add("bg-" + cls);
     if (mode == "light") {
       setMode("dark");
       setColorChange("white");
       setSwitchModeText("Light Mode");
       showAlert("Enabled dark mode", "success");
-      {/*document.title = "TextUtils-Dark Mode";*/}
-      {/*setInterval(() => {
+      {
+        /*document.title = "TextUtils-Dark Mode";*/
+      }
+      {
+        /*setInterval(() => {
         document.title = "Install text utils";
       }, 3000);
       setInterval(() => {
         document.title = "TextUtils is amazing";
-      }, 1000);*/}
+      }, 1000);*/
+      }
 
       document.body.style.backgroundColor = "black"; // Light background
       document.body.style.color = "white";
@@ -69,7 +73,9 @@ function App() {
       setColorChange("black");
       setSwitchModeText("Dark Mode");
       showAlert("Enabled light mode", "success");
-      {/*document.title = "TextUtils-Light Mode";*/}
+      {
+        /*document.title = "TextUtils-Light Mode";*/
+      }
 
       document.body.style.backgroundColor = "white"; // Light background
       document.body.style.color = "black";
@@ -92,7 +98,10 @@ function App() {
         <div className="container my-3">
           <Switch>
             <Route exact path="/about">
-              <About toggleSwitchMode={toggleSwitchMode} textColor={textColor}/>
+              <About
+                toggleSwitchMode={toggleSwitchMode}
+                textColor={textColor}
+              />
             </Route>
             <Route exact path="/">
               <TextForm
